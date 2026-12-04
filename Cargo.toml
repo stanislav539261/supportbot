@@ -1,0 +1,13 @@
+[package]
+name = "telegram_bot"
+version = "1.0.0"
+edition = "2024"
+
+[dependencies]
+chrono = { version = "0.4" }
+fastrand = "*"
+frankenstein = { version = "0.40", features = [ "client-reqwest" ] }
+itertools = { version = "0.14" }
+mysql = { version = "26", features = [ "chrono" ] }
+rust_xlsxwriter = { version = "0.86", features = [ "chrono" ] }
+tokio = { version = "1", features = [ "full" ] }
