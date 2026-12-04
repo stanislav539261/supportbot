@@ -29,7 +29,7 @@ GRANT ALL PRIVILEGES ON mybot_db.* TO mybot@localhost;
 target/release/telegram_bot --db mybot:password@127.0.0.1:3306:/mybot_db --token <токен_бота>
 ```
 
-Не включая бота, создаем пользователя/пользователей.
+Не выключая бота, создаем пользователя/пользователей.
 
 ```bash
 mysql -u mybot -p 'password'
